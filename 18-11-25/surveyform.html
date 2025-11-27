@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Survey form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e8ffe8;
+            display: flex;
+            justify-content: center;
+            padding: 30px;
+        }
+
+        .container {
+            width: 350px;
+            background: white;
+            padding: 20px;
+            border: 3px solid #00c44f;
+            border-radius: 8px;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="number"],
+        textarea,
+        select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        textarea {
+            height: 80px;
+        }
+
+        .submit-btn {
+            width: 100%;
+            background: #00c44f;
+            padding: 10px;
+            color: white;
+            font-size: 16px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .submit-btn:hover {
+            background-color: #009f3f;
+        }
+
+        .section-title {
+            margin-top: 15px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <form>
+
+            <label>Name</label>
+            <input type="text" placeholder="Enter your name">
+
+            <label>Email</label>
+            <input type="email" placeholder="Enter your email">
+
+            <label>Age</label>
+            <input type="number" placeholder="Enter your age">
+
+            <label>Which option best describes you?</label>
+            <select>
+                <option>Student</option>
+                <option>Professional</option>
+                <option>Teacher</option>
+                <option>Other</option>
+            </select>
+
+            <label>Would you recommend GeeksforGeeks to a friend?</label><br>
+            <input type="radio" name="recommend"> Yes<br>
+            <input type="radio" name="recommend"> No<br>
+            <input type="radio" name="recommend"> Maybe<br><br>
+
+            <label>Languages and Frameworks known <small>(Check all that apply)</small></label><br>
+            <input type="checkbox"> C<br>
+            <input type="checkbox"> C++<br>
+            <input type="checkbox"> C#<br>
+            <input type="checkbox"> Java<br>
+            <input type="checkbox"> Python<br>
+            <input type="checkbox"> JavaScript<br>
+            <input type="checkbox"> React<br>
+            <input type="checkbox"> Angular<br>
+            <input type="checkbox"> Django<br>
+            <input type="checkbox"> Spring<br><br>
+
+            <label>Any comments or suggestions</label>
+            <textarea placeholder="Enter your comment here"></textarea>
+
+            <button class="submit-btn">Submit</button>
+
+        </form>
+    </div>
+
+</body>
+</html>

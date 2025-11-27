@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PraRoz</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: url("https://images.pexels.com/photos/9667644/pexels-photo-9667644.jpeg");
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            color: white;
+        }
+
+        /* NAVBAR */
+        header {
+            width: 100%;
+            padding: 20px 50px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: rgba(0, 0, 0, 0.3);
+        }
+
+        .logo {
+            font-size: 28px;
+            color: orange;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
+
+        .nav-links li a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        .nav-links li a:hover {
+            color: orange;
+        }
+
+        .search-box {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .search-box input {
+            padding: 8px;
+            border-radius: 4px;
+            border: none;
+            outline: none;
+        }
+
+        .search-box button {
+            background: orange;
+            border: none;
+            padding: 8px 15px;
+            cursor: pointer;
+            color: white;
+            border-radius: 4px;
+        }
+
+        /* MAIN SECTION */
+        .main-section {
+            display: flex;
+            justify-content: space-between;
+            padding: 80px 50px;
+        }
+
+        .left-content {
+            width: 50%;
+        }
+
+        .left-content h1 {
+            font-size: 55px;
+            line-height: 1.2;
+        }
+
+        .left-content span {
+            color: orange;
+        }
+
+        .left-content p {
+            margin: 20px 0;
+            width: 70%;
+        }
+
+        .join-btn {
+            background: orange;
+            padding: 12px 25px;
+            border: none;
+            color: white;
+            cursor: pointer;
+            border-radius: 4px;
+            font-size: 16px;
+        }
+
+        /* LOGIN BOX */
+        .login-box {
+            width: 280px;
+            padding: 30px;
+            background: rgba(0, 0, 0, 0.85);
+            border-radius: 8px;
+        }
+
+        .login-box h2 {
+            background: white;
+            color: black;
+            padding: 10px;
+            text-align: center;
+            margin-bottom: 20px;
+            border-radius: 6px;
+        }
+
+        .login-box input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: none;
+            border-bottom: 1px solid orange;
+            background: transparent;
+            color: white;
+        }
+
+        .login-btn {
+            width: 100%;
+            padding: 10px;
+            background: orange;
+            border: none;
+            margin-top: 10px;
+            color: white;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+
+        .login-box p {
+            margin-top: 15px;
+            font-size: 14px;
+        }
+
+        .login-box a {
+            color: orange;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 10px;
+        }
+
+        .social-links i {
+            background: white;
+            color: black;
+            padding: 8px;
+            border-radius: 50%;
+            font-size: 14px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <div class="logo">PraRoz</div>
+
+        <ul class="nav-links">
+            <li><a href="#">HOME</a></li>
+            <li><a href="#">ABOUT</a></li>
+            <li><a href="#">SERVICE</a></li>
+            <li><a href="#">DESIGN</a></li>
+            <li><a href="#">CONTACT</a></li>
+        </ul>
+
+        <div class="search-box">
+            <input type="text" placeholder="Hello guys">
+            <button>Search</button>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <section class="main-section">
+
+        <div class="left-content">
+            <h1>Web Design & <br><span>Development</span> Course</h1>
+            <p>
+                Web Design is a specialisation of the design stream. They also use HTML,
+                CSS, WYSIWYG editing software, mark up validators etc., to create design elements.
+            </p>
+            <button class="join-btn">JOIN US</button>
+        </div>
+
+        <!-- LOGIN BOX -->
+        <div class="login-box">
+            <h2>Login Here</h2>
+
+            <input type="text" placeholder="Enter Username Here">
+            <input type="password" placeholder="Enter Password Here">
+
+            <button class="login-btn">Login</button>
+
+            <p>Don’t have an account? <a href="#">Sign up here</a></p>
+
+            <h3 style="margin-top: 10px;">Log in with</h3>
+
+            <div class="social-links">
+                <i>F</i>
+                <i>I</i>
+                <i>T</i>
+                <i>G</i>
+                <i>S</i>
+            </div>
+        </div>
+
+    </section>
+</body>
+</html>

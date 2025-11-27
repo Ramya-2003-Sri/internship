@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login & Signup UI</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(135deg, #a445ff, #6a00ff);
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 40px;
+    }
+
+    .card {
+        width: 330px;
+        background: #ffffff;
+        border-radius: 18px;
+        padding: 30px 25px;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        text-align: center;
+    }
+
+    h2 {
+        font-size: 26px;
+        margin-bottom: 20px;
+        color: #000;
+        position: relative;
+    }
+
+    h2::after {
+        content: "";
+        width: 60px;
+        height: 3px;
+        background: #a445ff;
+        display: block;
+        margin: 6px auto 0;
+        border-radius: 2px;
+    }
+
+    .input-box {
+        text-align: left;
+        margin-bottom: 18px;
+    }
+
+    .input-box input {
+        width: 100%;
+        padding: 10px 12px;
+        font-size: 15px;
+        border: 1px solid #a8a8a8;
+        border-radius: 8px;
+        outline: none;
+    }
+
+    .link {
+        display: block;
+        text-align: right;
+        margin-bottom: 15px;
+        font-size: 14px;
+    }
+
+    .link a {
+        color: #8a3eff;
+        text-decoration: none;
+    }
+
+    .btn {
+        width: 100%;
+        border: none;
+        padding: 12px;
+        font-size: 16px;
+        color: white;
+        border-radius: 30px;
+        cursor: pointer;
+        background: linear-gradient(135deg, #8a3eff, #d65bff);
+        margin-top: 10px;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        opacity: 0.9;
+        transform: translateY(-2px);
+    }
+
+    .small-text {
+        margin-top: 15px;
+        font-size: 14px;
+    }
+
+    .small-text a {
+        color: #8a3eff;
+        text-decoration: none;
+    }
+</style>
+
+</head>
+<body>
+
+<!-- Login Box -->
+<div class="card">
+    <h2>Login</h2>
+
+    <div class="input-box">
+        <input type="text" placeholder="Username">
+    </div>
+
+    <div class="input-box">
+        <input type="password" placeholder="Password">
+    </div>
+
+    <div class="link"><a href="#">Forgot password ?</a></div>
+
+    <button class="btn">Login</button>
+
+    <div class="small-text">
+        Don’t have an account ? <a href="#">Signup</a>
+    </div>
+
+    <div class="small-text"><a href="#">Need help ?</a></div>
+</div>
+
+<!-- Signup Box -->
+<div class="card">
+    <h2>Signup</h2>
+
+    <div class="input-box">
+        <input type="text" placeholder="Username">
+    </div>
+
+    <div class="input-box">
+        <input type="email" placeholder="Email Id">
+    </div>
+
+    <div class="input-box">
+        <input type="password" placeholder="Create password">
+    </div>
+
+    <div class="small-text">
+        By creating an account, I agree to the  
+        <a href="#">Terms and Conditions</a>
+    </div>
+
+    <button class="btn">Create Account</button>
+
+    <div class="small-text">
+        Already have an account ? <a href="#">Login</a>
+    </div>
+
+    <div class="small-text"><a href="#">Need help ?</a></div>
+</div>
+
+</body>
+</html>

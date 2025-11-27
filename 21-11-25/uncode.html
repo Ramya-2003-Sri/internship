@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Knowledge Base</title>
+<style>
+    /* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:Arial,sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    width: 100%;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: absolute;
+    top: 0;
+    z-index: 10;
+    color: aqua;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links a {
+    margin-left: 20px;
+    text-decoration: none;
+    color:white;
+    font-size: 15px;
+}
+
+.menu-icon {
+    display: none;
+    cursor: pointer;
+    font-size: 22px;
+}
+
+/* HERO SECTION */
+.hero {
+    position: relative;
+    width: 100%;
+    height: 75vh;
+    overflow: hidden;
+}
+
+.hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(55%);
+}
+
+.hero-content {
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    margin-bottom: 25px;
+}
+
+/* SEARCH BOX */
+.search-box {
+    display: flex;
+    justify-content: center;
+    background: white;
+    border-radius: 50px;
+    overflow: hidden;
+    width: 350px;
+    margin: auto;
+}
+
+.search-box input {
+    padding: 12px 18px;
+    border: none;
+    width: 100%;
+    outline: none;
+    font-size: 15px;
+     background: whitesmoke;
+}
+
+.search-box button {
+    padding: 12px 18px;
+    border: none;
+    cursor: pointer;
+    background: transparent;
+    font-size: 18px;
+}
+
+/* FEATURES SECTION */
+.features {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 35px;
+    padding: 60px 80px;
+    text-align: center;
+}
+
+.feature {
+    padding: 25px;
+}
+
+.feature .icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.feature h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.feature p {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .features {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .nav-links {
+        display: none;
+    }
+    .menu-icon {
+        display: block;
+    }
+    .features {
+        grid-template-columns: 1fr;
+    }
+}
+
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="logo">uncode</div>
+
+    <nav class="nav-links">
+        <a href="#">Home</a>
+        <a href="#">Pages ▾</a>
+        <a href="#">Features ▾</a>
+        <a href="#">Works ▾</a>
+        <a href="#">Blog ▾</a>
+        <a href="#">Shop ▾</a>
+    </nav>
+
+    <div class="menu-icon">☰</div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <img src="https://www.shutterstock.com/image-photo/happy-mature-business-woman-entrepreneur-600nw-2350002273.jpg" class="hero-img">
+
+    <div class="hero-content">
+        <h1>Basic knowledge, features and options.</h1>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search...">
+            <button>🔍</button>
+        </div>
+    </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+
+    <div class="feature">
+        <div class="icon">📕</div>
+        <h3>General</h3>
+        <p>We offer a range of training packages<br>in a range of subject areas.</p>
+    </div>
+
+    <div class="feature">
+        <div class="icon">⚙️</div>
+        <h3>Installation</h3>
+        <p>We offer a range of training packages<br>in a range of subject areas.</p>
+    </div>
+
+    <div class="feature">
+        <div class="icon">🎨</div>
+        <h3>Theme Options</h3>
+        <p>We offer a range of training packages<br>in a range of subject areas.</p>
+    </div>
+
+    <div class="feature">
+        <div class="icon">📄</div>
+        <h3>Pages & Posts</h3>
+        <p>We offer a range of training packages<br>in a range of subject areas.</p>
+    </div>
+
+</section>
+
+</body>
+</html>

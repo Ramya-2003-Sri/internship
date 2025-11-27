@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>letschat</title>
+
+    <style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #7b2ff7, #f107a3);
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .container {
+        width: 900px;
+        background: white;
+        border-radius: 10px;
+        display: flex;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        overflow: hidden;
+    }
+
+    
+    .left {
+        flex: 1;
+        background: #00a7c5;
+        color: white;
+        padding: 50px;
+    }
+
+    .left h2 {
+        font-size: 32px;
+        margin-bottom: 20px;
+    }
+
+    .left p {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    
+    .right {
+        flex: 1;
+        padding: 40px;
+    }
+
+    .right h2 {
+        font-size: 30px;
+        margin-bottom: 20px;
+    }
+
+    .right input,
+    .right textarea {
+        width: 100%;
+        padding: 12px;
+        margin: 10px 0;
+        border: 1px solid #ddd;
+        border-radius: 5px;
+        font-size: 15px;
+    }
+
+    textarea {
+        height: 120px;
+    }
+
+    .btn {
+        width: 100%;
+        padding: 14px;
+        background: #00a7c5;
+        color: white;
+        font-size: 16px;
+        border: none;
+        border-radius: 20px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background: #0086a0;
+    }
+</style>
+</head>
+<body>
+    <div class="container">
+
+        <div class="left">
+            <h2>Let's Chat</h2>
+            <p>Whether you have a question, want to start a project or simply want to connect.</p>
+        <p>Feel free to send me a message in the contact form.</p>
+        </div>
+
+        <div class="right">
+            <h2>Contact</h2>
+            
+            <input type="text" placeholder="Name *" required>
+            <input type="email" placeholder="Email *" required>
+            <input type="text" placeholder="Company">
+            <input type="text" placeholder="Phone">
+            <textarea placeholder="Message"></textarea>
+
+            <button class="btn">SUBMIT</button>
+
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cards UI</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 50px 0;
+        }
+
+        .card {
+            width: 260px;
+            background: white;
+            border-radius: 20px;
+            padding: 30px 20px;
+            text-align: center;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+
+        .icon-box {
+            width: 60px;
+            height: 60px;
+            background: #007bff;
+            border-radius: 10px;
+            margin: 0 auto 20px auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 30px;
+        }
+
+        h3 {
+            margin-bottom: 10px;
+            font-size: 20px;
+        }
+
+        p {
+            font-size: 14px;
+            color: #777;
+            margin-bottom: 20px;
+        }
+
+        .line {
+            width: 80%;
+            height: 2px;
+            background: #007bff;
+            margin: 10px auto 20px auto;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #007bff;
+            color: white;
+            padding: 10px 25px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .btn:hover {
+            background: #005fcc;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- CARD 1 -->
+        <div class="card">
+            <div class="icon-box">⬈</div>
+            <h3>Visualize it</h3>
+            <p>Sample text. Click to select the text box.  
+               Click again or double click to start editing the text.</p>
+            <div class="line"></div>
+            <a href="#" class="btn">read more</a>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="card">
+            <div class="icon-box">✦</div>
+            <h3>Create it</h3>
+            <p>Sample text. Click to select the text box.  
+               Click again or double click to start editing the text.</p>
+            <div class="line"></div>
+            <a href="#" class="btn">read more</a>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="card">
+            <div class="icon-box">📊</div>
+            <h3>Grow it</h3>
+            <p>Sample text. Click to select the text box.  
+               Click again or double click to start editing the text.</p>
+            <div class="line"></div>
+            <a href="#" class="btn">read more</a>
+        </div>
+
+    </div>
+
+</body>
+</html>

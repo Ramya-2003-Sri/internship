@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Central Coffee</title>
+
+    <style>
+        /* Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            background: #252b42;
+            color: white;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .navbar a {
+            margin-left: 20px;
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            background: url("https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/newscms/2019_33/2203981/171026-better-coffee-boost-se-329p.jpg") center/cover no-repeat;
+            height: 380px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+
+        .hero-text h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+
+        .hero-text p {
+            font-size: 18px;
+        }
+
+        /* ABOUT */
+        .about {
+            background: #e7dbc7;
+            padding: 60px;
+        }
+
+        .about h2 {
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        .about p {
+            max-width: 700px;
+            line-height: 1.6;
+        }
+
+        .about-images {
+            margin-top: 25px;
+            display: flex;
+            gap: 20px;
+        }
+
+        .about-images img {
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        /* MENU */
+        .menu {
+            background: #2e3248;
+            color: white;
+            padding: 60px;
+        }
+
+        .menu h2 {
+            font-size: 28px;
+        }
+
+        .menu p {
+            max-width: 700px;
+            margin: 15px 0 40px;
+            line-height: 1.6;
+        }
+
+        .menu-grid {
+            display: flex;
+            gap: 40px;
+        }
+
+        .menu-item {
+            width: 50%;
+        }
+
+        .menu-item img {
+            width: 100%;
+            border-radius: 6px;
+            margin-bottom: 15px;
+        }
+
+        .menu-item ul {
+            list-style: none;
+        }
+
+        .menu-item li {
+            padding: 4px 0;
+        }
+
+        /* LOCATION */
+        .location {
+            padding: 60px;
+            background: #e7dbc7;
+        }
+
+        .location-content {
+            display: flex;
+            gap: 40px;
+            margin-top: 20px;
+        }
+
+        .location-content img {
+            border-radius: 5px;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #252b42;
+            padding: 20px;
+            color: white;
+            text-align: center;
+        }
+    </style>
+
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">Central Coffee</div>
+        <nav>
+            <a href="#">About</a>
+            <a href="#">Menu</a>
+            <a href="#">Location</a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Central Coffee</h1>
+            <p>Bespoke organically-sourced coffee</p>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about">
+        <h2>About</h2>
+        <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed lorem sapien, ornare fermentum massa,
+            blandit lacinia augue. Maecenas vitae lacus euismod, semper justo a, facilisis sapien. 
+            Vivamus suscipit ultricies velit eu vehicula.
+        </p>
+
+        <div class="about-images">
+            <img src="https://foodal.com/wp-content/uploads/2015/05/Coffee-101-How-to-Make-the-Perfect-Cup.jpg">
+            <img src="https://www.shutterstock.com/shutterstock/photos/103453010/display_1500/stock-photo-beautiful-girl-drinking-coffee-outside-103453010.jpg">
+            <img src="https://static.wixstatic.com/media/f5c9b7_5f464f2af44c4df384fbaf3859c08e29~mv2.png/v1/fill/w_640,h_388,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/f5c9b7_5f464f2af44c4df384fbaf3859c08e29~mv2.png">
+            <img src="https://cdn.shopify.com/s/files/1/0631/6703/7699/files/Espresso_Coffee_fb389845-c4a2-4b37-b930-6941a0b97ebc.webp?v=1750923283">
+        </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="menu">
+        <h2>Menu</h2>
+        <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec sagittis nunc a fermentum ornare.
+            Mauris facilisis gravida velit at malesuada. Vestibulum ante ipsum primis in faucibus orci luctus.
+        </p>
+
+        <div class="menu-grid">
+            <div class="menu-item">
+                <h3>Drinks</h3>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStOP5GKVHQnoq4I3GNrTBFXyEhtYXrodhSEw&s">
+                <ul>
+                    <li>El Castello (Colombian)</li>
+                    <li>La Aurora (Ecuador)</li>
+                    <li>Moonrise (Brazil)</li>
+                    <li>Peppermint tea</li>
+                    <li>Black tea</li>
+                </ul>
+            </div>
+
+            <div class="menu-item">
+                <h3>Food</h3>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6Bfc2cK5q1Pvb7QofaXd-KEopZEOj8L5RFQ&s">
+                <ul>
+                    <li>Fritata (Bacon or Veggie, Potato Crusted Bite)</li>
+                    <li>Croissant</li>
+                    <li>Cookie platter</li>
+                    <li>Various sweet goods</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- LOCATION -->
+    <section class="location">
+        <h2>Location</h2>
+        <div class="location-content">
+           <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30458.013503087368!2d78.42461585998535!3d17.39970499147094!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb975a8bb3c893%3A0x4698228a5b229d2b!2sCafe%20Niloufer!5e0!3m2!1sen!2sin!4v1763969260486!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+            <div class="hours">
+                <h3>Hours</h3>
+                <p>Mon–Thurs: 7am – 9pm</p>
+                <p>Fri–Sun: 9am – 10pm</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        © 2024 Central Coffee
+    </footer>
+
+</body>
+</html>
